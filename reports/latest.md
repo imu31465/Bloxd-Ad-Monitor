@@ -1,6 +1,6 @@
 # Latest ad scan
 
-- Generated: `2026-11-29T16:50:32Z`
+- Generated: `2026-11-29T22:55:26Z`
 - Source manifest: [https://raw.githubusercontent.com/imu31465/Bloxd-Build-Monitor/main/.monitor-state.json](https://raw.githubusercontent.com/imu31465/Bloxd-Build-Monitor/main/.monitor-state.json)
 - Environments: **3**
 - JavaScript assets considered: **2132**
