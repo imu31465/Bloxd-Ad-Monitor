@@ -5,49 +5,49 @@
         "chunk_id": null,
         "detector_id": "adinplay-video-adapter",
         "environment": "bloxd.io",
-        "from_sha256": "c955b69951d38f18cf4d2e1faf57a8f0eca96c52af191f360e5d2c1bb1eb07ae",
+        "from_sha256": "79c81bac0eea6fd4edf6e8e64167072c3e77cd51219737f9e4ed9cc501faf72e",
         "path": "bundles/bloxd.io/main.js",
-        "to_sha256": "79c81bac0eea6fd4edf6e8e64167072c3e77cd51219737f9e4ed9cc501faf72e"
+        "to_sha256": "d4e06b1ea31d1ec435b9c26921225e8e300e4c95680e38e9ae4d60f7b72c7af4"
       },
       {
         "chunk_id": null,
         "detector_id": "admob-mobile-adapter",
         "environment": "bloxd.io",
-        "from_sha256": "c955b69951d38f18cf4d2e1faf57a8f0eca96c52af191f360e5d2c1bb1eb07ae",
+        "from_sha256": "79c81bac0eea6fd4edf6e8e64167072c3e77cd51219737f9e4ed9cc501faf72e",
         "path": "bundles/bloxd.io/main.js",
-        "to_sha256": "79c81bac0eea6fd4edf6e8e64167072c3e77cd51219737f9e4ed9cc501faf72e"
+        "to_sha256": "d4e06b1ea31d1ec435b9c26921225e8e300e4c95680e38e9ae4d60f7b72c7af4"
       },
       {
         "chunk_id": null,
         "detector_id": "adinplay-video-adapter",
         "environment": "preprod.bloxd.io",
-        "from_sha256": "9efe4370c7a52060d4b264a058b1d5ced2a3605f9124d3eed9af623bffbb8c51",
+        "from_sha256": "46bc75c84cbce772db6b83816479e28bf12eaf62101904091aefef08ace43048",
         "path": "bundles/preprod.bloxd.io/main.js",
-        "to_sha256": "46bc75c84cbce772db6b83816479e28bf12eaf62101904091aefef08ace43048"
+        "to_sha256": "5e893aec350469317835792da7328c0f461db246023e40e02dfe062cd443fc1a"
       },
       {
         "chunk_id": null,
         "detector_id": "admob-mobile-adapter",
         "environment": "preprod.bloxd.io",
-        "from_sha256": "9efe4370c7a52060d4b264a058b1d5ced2a3605f9124d3eed9af623bffbb8c51",
+        "from_sha256": "46bc75c84cbce772db6b83816479e28bf12eaf62101904091aefef08ace43048",
         "path": "bundles/preprod.bloxd.io/main.js",
-        "to_sha256": "46bc75c84cbce772db6b83816479e28bf12eaf62101904091aefef08ace43048"
+        "to_sha256": "5e893aec350469317835792da7328c0f461db246023e40e02dfe062cd443fc1a"
       },
       {
         "chunk_id": null,
         "detector_id": "adinplay-video-adapter",
         "environment": "staging.bloxd.io",
-        "from_sha256": "c955b69951d38f18cf4d2e1faf57a8f0eca96c52af191f360e5d2c1bb1eb07ae",
+        "from_sha256": "79c81bac0eea6fd4edf6e8e64167072c3e77cd51219737f9e4ed9cc501faf72e",
         "path": "bundles/staging.bloxd.io/main.js",
-        "to_sha256": "79c81bac0eea6fd4edf6e8e64167072c3e77cd51219737f9e4ed9cc501faf72e"
+        "to_sha256": "d4e06b1ea31d1ec435b9c26921225e8e300e4c95680e38e9ae4d60f7b72c7af4"
       },
       {
         "chunk_id": null,
         "detector_id": "admob-mobile-adapter",
         "environment": "staging.bloxd.io",
-        "from_sha256": "c955b69951d38f18cf4d2e1faf57a8f0eca96c52af191f360e5d2c1bb1eb07ae",
+        "from_sha256": "79c81bac0eea6fd4edf6e8e64167072c3e77cd51219737f9e4ed9cc501faf72e",
         "path": "bundles/staging.bloxd.io/main.js",
-        "to_sha256": "79c81bac0eea6fd4edf6e8e64167072c3e77cd51219737f9e4ed9cc501faf72e"
+        "to_sha256": "d4e06b1ea31d1ec435b9c26921225e8e300e4c95680e38e9ae4d60f7b72c7af4"
       }
     ],
     "disappeared": [],
@@ -56,11 +56,11 @@
         "detector_id": "adinplay-video-adapter",
         "environment": "bloxd.io",
         "from": [
-          "173",
+          "169",
           "bundles/bloxd.io/main.js"
         ],
         "to": [
-          "169",
+          "173",
           "bundles/bloxd.io/main.js"
         ]
       },
@@ -68,21 +68,21 @@
         "detector_id": "aditude-instream-adapter",
         "environment": "bloxd.io",
         "from": [
-          "175"
+          "171"
         ],
         "to": [
-          "171"
+          "175"
         ]
       },
       {
         "detector_id": "admob-mobile-adapter",
         "environment": "bloxd.io",
         "from": [
-          "172",
+          "168",
           "bundles/bloxd.io/main.js"
         ],
         "to": [
-          "168",
+          "172",
           "bundles/bloxd.io/main.js"
         ]
       },
@@ -90,21 +90,21 @@
         "detector_id": "coolmathgames-video-adapter",
         "environment": "bloxd.io",
         "from": [
-          "171"
+          "167"
         ],
         "to": [
-          "167"
+          "171"
         ]
       },
       {
         "detector_id": "adinplay-video-adapter",
         "environment": "preprod.bloxd.io",
         "from": [
-          "173",
+          "169",
           "bundles/preprod.bloxd.io/main.js"
         ],
         "to": [
-          "169",
+          "173",
           "bundles/preprod.bloxd.io/main.js"
         ]
       },
@@ -112,21 +112,21 @@
         "detector_id": "aditude-instream-adapter",
         "environment": "preprod.bloxd.io",
         "from": [
-          "175"
+          "171"
         ],
         "to": [
-          "171"
+          "175"
         ]
       },
       {
         "detector_id": "admob-mobile-adapter",
         "environment": "preprod.bloxd.io",
         "from": [
-          "172",
+          "168",
           "bundles/preprod.bloxd.io/main.js"
         ],
         "to": [
-          "168",
+          "172",
           "bundles/preprod.bloxd.io/main.js"
         ]
       },
@@ -134,21 +134,21 @@
         "detector_id": "coolmathgames-video-adapter",
         "environment": "preprod.bloxd.io",
         "from": [
-          "171"
+          "167"
         ],
         "to": [
-          "167"
+          "171"
         ]
       },
       {
         "detector_id": "adinplay-video-adapter",
         "environment": "staging.bloxd.io",
         "from": [
-          "173",
+          "169",
           "bundles/staging.bloxd.io/main.js"
         ],
         "to": [
-          "169",
+          "173",
           "bundles/staging.bloxd.io/main.js"
         ]
       },
@@ -156,21 +156,21 @@
         "detector_id": "aditude-instream-adapter",
         "environment": "staging.bloxd.io",
         "from": [
-          "175"
+          "171"
         ],
         "to": [
-          "171"
+          "175"
         ]
       },
       {
         "detector_id": "admob-mobile-adapter",
         "environment": "staging.bloxd.io",
         "from": [
-          "172",
+          "168",
           "bundles/staging.bloxd.io/main.js"
         ],
         "to": [
-          "168",
+          "172",
           "bundles/staging.bloxd.io/main.js"
         ]
       },
@@ -178,10 +178,10 @@
         "detector_id": "coolmathgames-video-adapter",
         "environment": "staging.bloxd.io",
         "from": [
-          "171"
+          "167"
         ],
         "to": [
-          "167"
+          "171"
         ]
       }
     ],
@@ -189,27 +189,27 @@
   },
   "environments": {
     "bloxd.io": {
-      "build": "2goem.1258214c",
-      "checked_at": "2026-12-01T10:40:44+09:00",
-      "javascript_assets": 716
+      "build": "31brog.767ccb17",
+      "checked_at": "2026-12-02T03:47:45+09:00",
+      "javascript_assets": 726
     },
     "preprod.bloxd.io": {
-      "build": "u1vbvt.471173eb",
-      "checked_at": "2026-12-01T10:41:34+09:00",
-      "javascript_assets": 716
+      "build": "pvr3rl.a3e107be",
+      "checked_at": "2026-12-02T03:48:28+09:00",
+      "javascript_assets": 726
     },
     "staging.bloxd.io": {
-      "build": "2goem.1258214c",
-      "checked_at": "2026-12-01T10:41:34+09:00",
-      "javascript_assets": 716
+      "build": "31brog.767ccb17",
+      "checked_at": "2026-12-02T03:48:28+09:00",
+      "javascript_assets": 726
     }
   },
   "filter_rules": [],
-  "generated_at": "2026-12-01T05:10:53Z",
+  "generated_at": "2026-12-01T23:50:29Z",
   "occurrences": [
     {
-      "build": "2goem.1258214c",
-      "checked_at": "2026-12-01T10:40:44+09:00",
+      "build": "31brog.767ccb17",
+      "checked_at": "2026-12-02T03:47:45+09:00",
       "chunk_id": null,
       "confidence": "high",
       "detector_id": "adinplay-video-adapter",
@@ -232,14 +232,14 @@
       ],
       "path": "bundles/bloxd.io/main.js",
       "publish_filter": false,
-      "sha256": "79c81bac0eea6fd4edf6e8e64167072c3e77cd51219737f9e4ed9cc501faf72e",
-      "source_filename": "2goem.main.1258214c.js",
-      "source_url": "https://bloxd.io/static/js/2goem.main.1258214c.js"
+      "sha256": "d4e06b1ea31d1ec435b9c26921225e8e300e4c95680e38e9ae4d60f7b72c7af4",
+      "source_filename": "31brog.main.767ccb17.js",
+      "source_url": "https://bloxd.io/static/js/31brog.main.767ccb17.js"
     },
     {
-      "build": "2goem.1258214c",
-      "checked_at": "2026-12-01T10:40:44+09:00",
-      "chunk_id": "169",
+      "build": "31brog.767ccb17",
+      "checked_at": "2026-12-02T03:47:45+09:00",
+      "chunk_id": "173",
       "confidence": "high",
       "detector_id": "adinplay-video-adapter",
       "detector_name": "AdInPlay video and banner adapter",
@@ -255,23 +255,23 @@
       ],
       "filter_note": "Tracked for visibility only; no automatic block rule is generated.",
       "filterable": false,
-      "identity": "chunk.js:169",
+      "identity": "chunk.js:173",
       "matched_groups": [
         "AdinPlaySdkAdaptor",
         "api.adinplay.com | aiptag",
         "startPreRoll | adplayer",
         "renderBanner | aipDisplayTag"
       ],
-      "path": "bundles/bloxd.io/chunks/js/169.js",
+      "path": "bundles/bloxd.io/chunks/js/173.js",
       "publish_filter": false,
-      "sha256": "3059093c04aece68ac61284bef48e865bb2c5349385b7713d15dca8d88bb28a8",
-      "source_filename": "2goem.169.11bfc86d.chunk.js",
-      "source_url": "https://bloxd.io/static/js/2goem.169.11bfc86d.chunk.js"
+      "sha256": "489d745de90c13c512fc815cd015f29d422a27ec4a80ab255c6ad1bfc09eef40",
+      "source_filename": "31brog.173.99d0dde8.chunk.js",
+      "source_url": "https://bloxd.io/static/js/31brog.173.99d0dde8.chunk.js"
     },
     {
-      "build": "2goem.1258214c",
-      "checked_at": "2026-12-01T10:40:44+09:00",
-      "chunk_id": "171",
+      "build": "31brog.767ccb17",
+      "checked_at": "2026-12-02T03:47:45+09:00",
+      "chunk_id": "175",
       "confidence": "high",
       "detector_id": "aditude-instream-adapter",
       "detector_name": "Aditude instream adapter",
@@ -284,111 +284,111 @@
       ],
       "filter_note": "Tracked for visibility only; no automatic blocking rule is generated.",
       "filterable": false,
-      "identity": "chunk.js:171",
+      "identity": "chunk.js:175",
       "matched_groups": [
         "AditudeSdkAdaptor",
         "requestInstreamPlayer | edge.aditude.io",
         "GenericVideoWrapper"
+      ],
+      "path": "bundles/bloxd.io/chunks/js/175.js",
+      "publish_filter": false,
+      "sha256": "847621ff9d56616b2d79f9d1af39de96a7e683366be6dc6f1b271d02904ae27d",
+      "source_filename": "31brog.175.7bf5bf8a.chunk.js",
+      "source_url": "https://bloxd.io/static/js/31brog.175.7bf5bf8a.chunk.js"
+    },
+    {
+      "build": "31brog.767ccb17",
+      "checked_at": "2026-12-02T03:47:45+09:00",
+      "chunk_id": null,
+      "confidence": "high",
+      "detector_id": "admob-mobile-adapter",
+      "detector_name": "AdMob mobile ad adapter",
+      "environment": "bloxd.io",
+      "evidence": [
+        "AdMobSdkAdaptor",
+        "ads.showRewarded",
+        "ads.showInterstitial",
+        "ads.showBanner",
+        "renderBanner"
+      ],
+      "filter_note": "Tracked for visibility only; do not block automatically because this is a mobile SDK bridge.",
+      "filterable": false,
+      "identity": "js:main",
+      "matched_groups": [
+        "AdMobSdkAdaptor",
+        "ads.showRewarded | ads.showInterstitial",
+        "ads.showBanner | renderBanner"
+      ],
+      "path": "bundles/bloxd.io/main.js",
+      "publish_filter": false,
+      "sha256": "d4e06b1ea31d1ec435b9c26921225e8e300e4c95680e38e9ae4d60f7b72c7af4",
+      "source_filename": "31brog.main.767ccb17.js",
+      "source_url": "https://bloxd.io/static/js/31brog.main.767ccb17.js"
+    },
+    {
+      "build": "31brog.767ccb17",
+      "checked_at": "2026-12-02T03:47:45+09:00",
+      "chunk_id": "172",
+      "confidence": "high",
+      "detector_id": "admob-mobile-adapter",
+      "detector_name": "AdMob mobile ad adapter",
+      "environment": "bloxd.io",
+      "evidence": [
+        "AdMobSdkAdaptor",
+        "ads.showRewarded",
+        "ads.showInterstitial",
+        "ads.showBanner",
+        "renderBanner"
+      ],
+      "filter_note": "Tracked for visibility only; do not block automatically because this is a mobile SDK bridge.",
+      "filterable": false,
+      "identity": "chunk.js:172",
+      "matched_groups": [
+        "AdMobSdkAdaptor",
+        "ads.showRewarded | ads.showInterstitial",
+        "ads.showBanner | renderBanner"
+      ],
+      "path": "bundles/bloxd.io/chunks/js/172.js",
+      "publish_filter": false,
+      "sha256": "170db5fbb581effcba690f1f0ae5dfd8f510492dccdfc07708f87d251d17432d",
+      "source_filename": "31brog.172.35e8914b.chunk.js",
+      "source_url": "https://bloxd.io/static/js/31brog.172.35e8914b.chunk.js"
+    },
+    {
+      "build": "31brog.767ccb17",
+      "checked_at": "2026-12-02T03:47:45+09:00",
+      "chunk_id": "171",
+      "confidence": "high",
+      "detector_id": "coolmathgames-video-adapter",
+      "detector_name": "CoolMathGames video ad adapter",
+      "environment": "bloxd.io",
+      "evidence": [
+        "CoolMathGamesSdkAdaptor",
+        "cmg-ads.js",
+        "cmgAdBreak",
+        "adBreakStart",
+        "adBreakComplete",
+        "adStartSoPause",
+        "adCompleteSoResume"
+      ],
+      "filter_note": "Tracked for visibility only; the chunk can contain host SDK integration and is not automatically blocked.",
+      "filterable": false,
+      "identity": "chunk.js:171",
+      "matched_groups": [
+        "CoolMathGamesSdkAdaptor",
+        "cmg-ads.js | cmgAdBreak",
+        "adBreakStart | adBreakComplete",
+        "adStartSoPause | adCompleteSoResume"
       ],
       "path": "bundles/bloxd.io/chunks/js/171.js",
       "publish_filter": false,
-      "sha256": "e256555c31a98081e4e62b8f8b2193574f335b1f664b67fb8123f597d901562e",
-      "source_filename": "2goem.171.ccde21be.chunk.js",
-      "source_url": "https://bloxd.io/static/js/2goem.171.ccde21be.chunk.js"
+      "sha256": "94db951f0698a05a1e90ea216b6ef9bbd051f44b32547813501e199212548390",
+      "source_filename": "31brog.171.7de06511.chunk.js",
+      "source_url": "https://bloxd.io/static/js/31brog.171.7de06511.chunk.js"
     },
     {
-      "build": "2goem.1258214c",
-      "checked_at": "2026-12-01T10:40:44+09:00",
-      "chunk_id": null,
-      "confidence": "high",
-      "detector_id": "admob-mobile-adapter",
-      "detector_name": "AdMob mobile ad adapter",
-      "environment": "bloxd.io",
-      "evidence": [
-        "AdMobSdkAdaptor",
-        "ads.showRewarded",
-        "ads.showInterstitial",
-        "ads.showBanner",
-        "renderBanner"
-      ],
-      "filter_note": "Tracked for visibility only; do not block automatically because this is a mobile SDK bridge.",
-      "filterable": false,
-      "identity": "js:main",
-      "matched_groups": [
-        "AdMobSdkAdaptor",
-        "ads.showRewarded | ads.showInterstitial",
-        "ads.showBanner | renderBanner"
-      ],
-      "path": "bundles/bloxd.io/main.js",
-      "publish_filter": false,
-      "sha256": "79c81bac0eea6fd4edf6e8e64167072c3e77cd51219737f9e4ed9cc501faf72e",
-      "source_filename": "2goem.main.1258214c.js",
-      "source_url": "https://bloxd.io/static/js/2goem.main.1258214c.js"
-    },
-    {
-      "build": "2goem.1258214c",
-      "checked_at": "2026-12-01T10:40:44+09:00",
-      "chunk_id": "168",
-      "confidence": "high",
-      "detector_id": "admob-mobile-adapter",
-      "detector_name": "AdMob mobile ad adapter",
-      "environment": "bloxd.io",
-      "evidence": [
-        "AdMobSdkAdaptor",
-        "ads.showRewarded",
-        "ads.showInterstitial",
-        "ads.showBanner",
-        "renderBanner"
-      ],
-      "filter_note": "Tracked for visibility only; do not block automatically because this is a mobile SDK bridge.",
-      "filterable": false,
-      "identity": "chunk.js:168",
-      "matched_groups": [
-        "AdMobSdkAdaptor",
-        "ads.showRewarded | ads.showInterstitial",
-        "ads.showBanner | renderBanner"
-      ],
-      "path": "bundles/bloxd.io/chunks/js/168.js",
-      "publish_filter": false,
-      "sha256": "88b83a986761cf910ad30de76a7a94fc5829f36a7ff42011450e8c24fed02695",
-      "source_filename": "2goem.168.feee0aa1.chunk.js",
-      "source_url": "https://bloxd.io/static/js/2goem.168.feee0aa1.chunk.js"
-    },
-    {
-      "build": "2goem.1258214c",
-      "checked_at": "2026-12-01T10:40:44+09:00",
-      "chunk_id": "167",
-      "confidence": "high",
-      "detector_id": "coolmathgames-video-adapter",
-      "detector_name": "CoolMathGames video ad adapter",
-      "environment": "bloxd.io",
-      "evidence": [
-        "CoolMathGamesSdkAdaptor",
-        "cmg-ads.js",
-        "cmgAdBreak",
-        "adBreakStart",
-        "adBreakComplete",
-        "adStartSoPause",
-        "adCompleteSoResume"
-      ],
-      "filter_note": "Tracked for visibility only; the chunk can contain host SDK integration and is not automatically blocked.",
-      "filterable": false,
-      "identity": "chunk.js:167",
-      "matched_groups": [
-        "CoolMathGamesSdkAdaptor",
-        "cmg-ads.js | cmgAdBreak",
-        "adBreakStart | adBreakComplete",
-        "adStartSoPause | adCompleteSoResume"
-      ],
-      "path": "bundles/bloxd.io/chunks/js/167.js",
-      "publish_filter": false,
-      "sha256": "084849b9c92956076e4980f93741a33a5c764d5a19830c5bfba611c88e58f515",
-      "source_filename": "2goem.167.bcb6370d.chunk.js",
-      "source_url": "https://bloxd.io/static/js/2goem.167.bcb6370d.chunk.js"
-    },
-    {
-      "build": "u1vbvt.471173eb",
-      "checked_at": "2026-12-01T10:41:34+09:00",
+      "build": "pvr3rl.a3e107be",
+      "checked_at": "2026-12-02T03:48:28+09:00",
       "chunk_id": null,
       "confidence": "high",
       "detector_id": "adinplay-video-adapter",
@@ -411,14 +411,14 @@
       ],
       "path": "bundles/preprod.bloxd.io/main.js",
       "publish_filter": false,
-      "sha256": "46bc75c84cbce772db6b83816479e28bf12eaf62101904091aefef08ace43048",
-      "source_filename": "u1vbvt.main.471173eb.js",
-      "source_url": "https://preprod.bloxd.io/static/js/u1vbvt.main.471173eb.js"
+      "sha256": "5e893aec350469317835792da7328c0f461db246023e40e02dfe062cd443fc1a",
+      "source_filename": "pvr3rl.main.a3e107be.js",
+      "source_url": "https://preprod.bloxd.io/static/js/pvr3rl.main.a3e107be.js"
     },
     {
-      "build": "u1vbvt.471173eb",
-      "checked_at": "2026-12-01T10:41:34+09:00",
-      "chunk_id": "169",
+      "build": "pvr3rl.a3e107be",
+      "checked_at": "2026-12-02T03:48:28+09:00",
+      "chunk_id": "173",
       "confidence": "high",
       "detector_id": "adinplay-video-adapter",
       "detector_name": "AdInPlay video and banner adapter",
@@ -434,23 +434,23 @@
       ],
       "filter_note": "Tracked for visibility only; no automatic block rule is generated.",
       "filterable": false,
-      "identity": "chunk.js:169",
+      "identity": "chunk.js:173",
       "matched_groups": [
         "AdinPlaySdkAdaptor",
         "api.adinplay.com | aiptag",
         "startPreRoll | adplayer",
         "renderBanner | aipDisplayTag"
       ],
-      "path": "bundles/preprod.bloxd.io/chunks/js/169.js",
+      "path": "bundles/preprod.bloxd.io/chunks/js/173.js",
       "publish_filter": false,
-      "sha256": "0ab8c47c434ba191d85b6045c8b4bad56e0415af656819b97abe364d5eb79ac4",
-      "source_filename": "u1vbvt.169.eab92ade.chunk.js",
-      "source_url": "https://preprod.bloxd.io/static/js/u1vbvt.169.eab92ade.chunk.js"
+      "sha256": "561aee1a220f73e132960e17537dbe422957afbfb55aa1a1baf832e7251ee705",
+      "source_filename": "pvr3rl.173.1ee45ceb.chunk.js",
+      "source_url": "https://preprod.bloxd.io/static/js/pvr3rl.173.1ee45ceb.chunk.js"
     },
     {
-      "build": "u1vbvt.471173eb",
-      "checked_at": "2026-12-01T10:41:34+09:00",
-      "chunk_id": "171",
+      "build": "pvr3rl.a3e107be",
+      "checked_at": "2026-12-02T03:48:28+09:00",
+      "chunk_id": "175",
       "confidence": "high",
       "detector_id": "aditude-instream-adapter",
       "detector_name": "Aditude instream adapter",
@@ -463,111 +463,111 @@
       ],
       "filter_note": "Tracked for visibility only; no automatic blocking rule is generated.",
       "filterable": false,
-      "identity": "chunk.js:171",
+      "identity": "chunk.js:175",
       "matched_groups": [
         "AditudeSdkAdaptor",
         "requestInstreamPlayer | edge.aditude.io",
         "GenericVideoWrapper"
+      ],
+      "path": "bundles/preprod.bloxd.io/chunks/js/175.js",
+      "publish_filter": false,
+      "sha256": "908297719f6ab37309c36f98d2f8d8d68e9f7811b668345fad515c6ce9f5c819",
+      "source_filename": "pvr3rl.175.aa36e331.chunk.js",
+      "source_url": "https://preprod.bloxd.io/static/js/pvr3rl.175.aa36e331.chunk.js"
+    },
+    {
+      "build": "pvr3rl.a3e107be",
+      "checked_at": "2026-12-02T03:48:28+09:00",
+      "chunk_id": null,
+      "confidence": "high",
+      "detector_id": "admob-mobile-adapter",
+      "detector_name": "AdMob mobile ad adapter",
+      "environment": "preprod.bloxd.io",
+      "evidence": [
+        "AdMobSdkAdaptor",
+        "ads.showRewarded",
+        "ads.showInterstitial",
+        "ads.showBanner",
+        "renderBanner"
+      ],
+      "filter_note": "Tracked for visibility only; do not block automatically because this is a mobile SDK bridge.",
+      "filterable": false,
+      "identity": "js:main",
+      "matched_groups": [
+        "AdMobSdkAdaptor",
+        "ads.showRewarded | ads.showInterstitial",
+        "ads.showBanner | renderBanner"
+      ],
+      "path": "bundles/preprod.bloxd.io/main.js",
+      "publish_filter": false,
+      "sha256": "5e893aec350469317835792da7328c0f461db246023e40e02dfe062cd443fc1a",
+      "source_filename": "pvr3rl.main.a3e107be.js",
+      "source_url": "https://preprod.bloxd.io/static/js/pvr3rl.main.a3e107be.js"
+    },
+    {
+      "build": "pvr3rl.a3e107be",
+      "checked_at": "2026-12-02T03:48:28+09:00",
+      "chunk_id": "172",
+      "confidence": "high",
+      "detector_id": "admob-mobile-adapter",
+      "detector_name": "AdMob mobile ad adapter",
+      "environment": "preprod.bloxd.io",
+      "evidence": [
+        "AdMobSdkAdaptor",
+        "ads.showRewarded",
+        "ads.showInterstitial",
+        "ads.showBanner",
+        "renderBanner"
+      ],
+      "filter_note": "Tracked for visibility only; do not block automatically because this is a mobile SDK bridge.",
+      "filterable": false,
+      "identity": "chunk.js:172",
+      "matched_groups": [
+        "AdMobSdkAdaptor",
+        "ads.showRewarded | ads.showInterstitial",
+        "ads.showBanner | renderBanner"
+      ],
+      "path": "bundles/preprod.bloxd.io/chunks/js/172.js",
+      "publish_filter": false,
+      "sha256": "f1c136139904a1fcbc4cb7f3a63752e5d76b35e2268dc49382f3a3fec9347c4a",
+      "source_filename": "pvr3rl.172.1b84d0b5.chunk.js",
+      "source_url": "https://preprod.bloxd.io/static/js/pvr3rl.172.1b84d0b5.chunk.js"
+    },
+    {
+      "build": "pvr3rl.a3e107be",
+      "checked_at": "2026-12-02T03:48:28+09:00",
+      "chunk_id": "171",
+      "confidence": "high",
+      "detector_id": "coolmathgames-video-adapter",
+      "detector_name": "CoolMathGames video ad adapter",
+      "environment": "preprod.bloxd.io",
+      "evidence": [
+        "CoolMathGamesSdkAdaptor",
+        "cmg-ads.js",
+        "cmgAdBreak",
+        "adBreakStart",
+        "adBreakComplete",
+        "adStartSoPause",
+        "adCompleteSoResume"
+      ],
+      "filter_note": "Tracked for visibility only; the chunk can contain host SDK integration and is not automatically blocked.",
+      "filterable": false,
+      "identity": "chunk.js:171",
+      "matched_groups": [
+        "CoolMathGamesSdkAdaptor",
+        "cmg-ads.js | cmgAdBreak",
+        "adBreakStart | adBreakComplete",
+        "adStartSoPause | adCompleteSoResume"
       ],
       "path": "bundles/preprod.bloxd.io/chunks/js/171.js",
       "publish_filter": false,
-      "sha256": "f8f5ba054c083a80e9dac9a734ffb8657091058a5017cda3763ab571110d1572",
-      "source_filename": "u1vbvt.171.7cca359e.chunk.js",
-      "source_url": "https://preprod.bloxd.io/static/js/u1vbvt.171.7cca359e.chunk.js"
+      "sha256": "be1e0e5c1e0847aaf03658ab162174a05127ab57077b81195128e9acc689a54e",
+      "source_filename": "pvr3rl.171.7245f8d7.chunk.js",
+      "source_url": "https://preprod.bloxd.io/static/js/pvr3rl.171.7245f8d7.chunk.js"
     },
     {
-      "build": "u1vbvt.471173eb",
-      "checked_at": "2026-12-01T10:41:34+09:00",
-      "chunk_id": null,
-      "confidence": "high",
-      "detector_id": "admob-mobile-adapter",
-      "detector_name": "AdMob mobile ad adapter",
-      "environment": "preprod.bloxd.io",
-      "evidence": [
-        "AdMobSdkAdaptor",
-        "ads.showRewarded",
-        "ads.showInterstitial",
-        "ads.showBanner",
-        "renderBanner"
-      ],
-      "filter_note": "Tracked for visibility only; do not block automatically because this is a mobile SDK bridge.",
-      "filterable": false,
-      "identity": "js:main",
-      "matched_groups": [
-        "AdMobSdkAdaptor",
-        "ads.showRewarded | ads.showInterstitial",
-        "ads.showBanner | renderBanner"
-      ],
-      "path": "bundles/preprod.bloxd.io/main.js",
-      "publish_filter": false,
-      "sha256": "46bc75c84cbce772db6b83816479e28bf12eaf62101904091aefef08ace43048",
-      "source_filename": "u1vbvt.main.471173eb.js",
-      "source_url": "https://preprod.bloxd.io/static/js/u1vbvt.main.471173eb.js"
-    },
-    {
-      "build": "u1vbvt.471173eb",
-      "checked_at": "2026-12-01T10:41:34+09:00",
-      "chunk_id": "168",
-      "confidence": "high",
-      "detector_id": "admob-mobile-adapter",
-      "detector_name": "AdMob mobile ad adapter",
-      "environment": "preprod.bloxd.io",
-      "evidence": [
-        "AdMobSdkAdaptor",
-        "ads.showRewarded",
-        "ads.showInterstitial",
-        "ads.showBanner",
-        "renderBanner"
-      ],
-      "filter_note": "Tracked for visibility only; do not block automatically because this is a mobile SDK bridge.",
-      "filterable": false,
-      "identity": "chunk.js:168",
-      "matched_groups": [
-        "AdMobSdkAdaptor",
-        "ads.showRewarded | ads.showInterstitial",
-        "ads.showBanner | renderBanner"
-      ],
-      "path": "bundles/preprod.bloxd.io/chunks/js/168.js",
-      "publish_filter": false,
-      "sha256": "fef6ef8dc8578d44d16349e751c1d6bfbe8fc7b675c94ecc714c92bd0ca94a24",
-      "source_filename": "u1vbvt.168.406c690e.chunk.js",
-      "source_url": "https://preprod.bloxd.io/static/js/u1vbvt.168.406c690e.chunk.js"
-    },
-    {
-      "build": "u1vbvt.471173eb",
-      "checked_at": "2026-12-01T10:41:34+09:00",
-      "chunk_id": "167",
-      "confidence": "high",
-      "detector_id": "coolmathgames-video-adapter",
-      "detector_name": "CoolMathGames video ad adapter",
-      "environment": "preprod.bloxd.io",
-      "evidence": [
-        "CoolMathGamesSdkAdaptor",
-        "cmg-ads.js",
-        "cmgAdBreak",
-        "adBreakStart",
-        "adBreakComplete",
-        "adStartSoPause",
-        "adCompleteSoResume"
-      ],
-      "filter_note": "Tracked for visibility only; the chunk can contain host SDK integration and is not automatically blocked.",
-      "filterable": false,
-      "identity": "chunk.js:167",
-      "matched_groups": [
-        "CoolMathGamesSdkAdaptor",
-        "cmg-ads.js | cmgAdBreak",
-        "adBreakStart | adBreakComplete",
-        "adStartSoPause | adCompleteSoResume"
-      ],
-      "path": "bundles/preprod.bloxd.io/chunks/js/167.js",
-      "publish_filter": false,
-      "sha256": "c72fe766f275ea1b8d68773bbbf128bfeadba251b7ea1bc2b8143a5b3257995e",
-      "source_filename": "u1vbvt.167.e9e9be24.chunk.js",
-      "source_url": "https://preprod.bloxd.io/static/js/u1vbvt.167.e9e9be24.chunk.js"
-    },
-    {
-      "build": "2goem.1258214c",
-      "checked_at": "2026-12-01T10:41:34+09:00",
+      "build": "31brog.767ccb17",
+      "checked_at": "2026-12-02T03:48:28+09:00",
       "chunk_id": null,
       "confidence": "high",
       "detector_id": "adinplay-video-adapter",
@@ -590,14 +590,14 @@
       ],
       "path": "bundles/staging.bloxd.io/main.js",
       "publish_filter": false,
-      "sha256": "79c81bac0eea6fd4edf6e8e64167072c3e77cd51219737f9e4ed9cc501faf72e",
-      "source_filename": "2goem.main.1258214c.js",
-      "source_url": "https://staging.bloxd.io/static/js/2goem.main.1258214c.js"
+      "sha256": "d4e06b1ea31d1ec435b9c26921225e8e300e4c95680e38e9ae4d60f7b72c7af4",
+      "source_filename": "31brog.main.767ccb17.js",
+      "source_url": "https://staging.bloxd.io/static/js/31brog.main.767ccb17.js"
     },
     {
-      "build": "2goem.1258214c",
-      "checked_at": "2026-12-01T10:41:34+09:00",
-      "chunk_id": "169",
+      "build": "31brog.767ccb17",
+      "checked_at": "2026-12-02T03:48:28+09:00",
+      "chunk_id": "173",
       "confidence": "high",
       "detector_id": "adinplay-video-adapter",
       "detector_name": "AdInPlay video and banner adapter",
@@ -613,23 +613,23 @@
       ],
       "filter_note": "Tracked for visibility only; no automatic block rule is generated.",
       "filterable": false,
-      "identity": "chunk.js:169",
+      "identity": "chunk.js:173",
       "matched_groups": [
         "AdinPlaySdkAdaptor",
         "api.adinplay.com | aiptag",
         "startPreRoll | adplayer",
         "renderBanner | aipDisplayTag"
       ],
-      "path": "bundles/staging.bloxd.io/chunks/js/169.js",
+      "path": "bundles/staging.bloxd.io/chunks/js/173.js",
       "publish_filter": false,
-      "sha256": "3059093c04aece68ac61284bef48e865bb2c5349385b7713d15dca8d88bb28a8",
-      "source_filename": "2goem.169.11bfc86d.chunk.js",
-      "source_url": "https://staging.bloxd.io/static/js/2goem.169.11bfc86d.chunk.js"
+      "sha256": "489d745de90c13c512fc815cd015f29d422a27ec4a80ab255c6ad1bfc09eef40",
+      "source_filename": "31brog.173.99d0dde8.chunk.js",
+      "source_url": "https://staging.bloxd.io/static/js/31brog.173.99d0dde8.chunk.js"
     },
     {
-      "build": "2goem.1258214c",
-      "checked_at": "2026-12-01T10:41:34+09:00",
-      "chunk_id": "171",
+      "build": "31brog.767ccb17",
+      "checked_at": "2026-12-02T03:48:28+09:00",
+      "chunk_id": "175",
       "confidence": "high",
       "detector_id": "aditude-instream-adapter",
       "detector_name": "Aditude instream adapter",
@@ -642,21 +642,21 @@
       ],
       "filter_note": "Tracked for visibility only; no automatic blocking rule is generated.",
       "filterable": false,
-      "identity": "chunk.js:171",
+      "identity": "chunk.js:175",
       "matched_groups": [
         "AditudeSdkAdaptor",
         "requestInstreamPlayer | edge.aditude.io",
         "GenericVideoWrapper"
       ],
-      "path": "bundles/staging.bloxd.io/chunks/js/171.js",
+      "path": "bundles/staging.bloxd.io/chunks/js/175.js",
       "publish_filter": false,
-      "sha256": "e256555c31a98081e4e62b8f8b2193574f335b1f664b67fb8123f597d901562e",
-      "source_filename": "2goem.171.ccde21be.chunk.js",
-      "source_url": "https://staging.bloxd.io/static/js/2goem.171.ccde21be.chunk.js"
+      "sha256": "847621ff9d56616b2d79f9d1af39de96a7e683366be6dc6f1b271d02904ae27d",
+      "source_filename": "31brog.175.7bf5bf8a.chunk.js",
+      "source_url": "https://staging.bloxd.io/static/js/31brog.175.7bf5bf8a.chunk.js"
     },
     {
-      "build": "2goem.1258214c",
-      "checked_at": "2026-12-01T10:41:34+09:00",
+      "build": "31brog.767ccb17",
+      "checked_at": "2026-12-02T03:48:28+09:00",
       "chunk_id": null,
       "confidence": "high",
       "detector_id": "admob-mobile-adapter",
@@ -679,14 +679,14 @@
       ],
       "path": "bundles/staging.bloxd.io/main.js",
       "publish_filter": false,
-      "sha256": "79c81bac0eea6fd4edf6e8e64167072c3e77cd51219737f9e4ed9cc501faf72e",
-      "source_filename": "2goem.main.1258214c.js",
-      "source_url": "https://staging.bloxd.io/static/js/2goem.main.1258214c.js"
+      "sha256": "d4e06b1ea31d1ec435b9c26921225e8e300e4c95680e38e9ae4d60f7b72c7af4",
+      "source_filename": "31brog.main.767ccb17.js",
+      "source_url": "https://staging.bloxd.io/static/js/31brog.main.767ccb17.js"
     },
     {
-      "build": "2goem.1258214c",
-      "checked_at": "2026-12-01T10:41:34+09:00",
-      "chunk_id": "168",
+      "build": "31brog.767ccb17",
+      "checked_at": "2026-12-02T03:48:28+09:00",
+      "chunk_id": "172",
       "confidence": "high",
       "detector_id": "admob-mobile-adapter",
       "detector_name": "AdMob mobile ad adapter",
@@ -700,22 +700,22 @@
       ],
       "filter_note": "Tracked for visibility only; do not block automatically because this is a mobile SDK bridge.",
       "filterable": false,
-      "identity": "chunk.js:168",
+      "identity": "chunk.js:172",
       "matched_groups": [
         "AdMobSdkAdaptor",
         "ads.showRewarded | ads.showInterstitial",
         "ads.showBanner | renderBanner"
       ],
-      "path": "bundles/staging.bloxd.io/chunks/js/168.js",
+      "path": "bundles/staging.bloxd.io/chunks/js/172.js",
       "publish_filter": false,
-      "sha256": "88b83a986761cf910ad30de76a7a94fc5829f36a7ff42011450e8c24fed02695",
-      "source_filename": "2goem.168.feee0aa1.chunk.js",
-      "source_url": "https://staging.bloxd.io/static/js/2goem.168.feee0aa1.chunk.js"
+      "sha256": "170db5fbb581effcba690f1f0ae5dfd8f510492dccdfc07708f87d251d17432d",
+      "source_filename": "31brog.172.35e8914b.chunk.js",
+      "source_url": "https://staging.bloxd.io/static/js/31brog.172.35e8914b.chunk.js"
     },
     {
-      "build": "2goem.1258214c",
-      "checked_at": "2026-12-01T10:41:34+09:00",
-      "chunk_id": "167",
+      "build": "31brog.767ccb17",
+      "checked_at": "2026-12-02T03:48:28+09:00",
+      "chunk_id": "171",
       "confidence": "high",
       "detector_id": "coolmathgames-video-adapter",
       "detector_name": "CoolMathGames video ad adapter",
@@ -731,18 +731,18 @@
       ],
       "filter_note": "Tracked for visibility only; the chunk can contain host SDK integration and is not automatically blocked.",
       "filterable": false,
-      "identity": "chunk.js:167",
+      "identity": "chunk.js:171",
       "matched_groups": [
         "CoolMathGamesSdkAdaptor",
         "cmg-ads.js | cmgAdBreak",
         "adBreakStart | adBreakComplete",
         "adStartSoPause | adCompleteSoResume"
       ],
-      "path": "bundles/staging.bloxd.io/chunks/js/167.js",
+      "path": "bundles/staging.bloxd.io/chunks/js/171.js",
       "publish_filter": false,
-      "sha256": "084849b9c92956076e4980f93741a33a5c764d5a19830c5bfba611c88e58f515",
-      "source_filename": "2goem.167.bcb6370d.chunk.js",
-      "source_url": "https://staging.bloxd.io/static/js/2goem.167.bcb6370d.chunk.js"
+      "sha256": "94db951f0698a05a1e90ea216b6ef9bbd051f44b32547813501e199212548390",
+      "source_filename": "31brog.171.7de06511.chunk.js",
+      "source_url": "https://staging.bloxd.io/static/js/31brog.171.7de06511.chunk.js"
     }
   ],
   "schema_version": 1,
@@ -756,9 +756,9 @@
     "detections": 18,
     "environments": 3,
     "filter_rules": 14,
-    "javascript_assets": 2148,
-    "new_hashes_scanned": 1432,
+    "javascript_assets": 2178,
+    "new_hashes_scanned": 1452,
     "static_filter_rules": 14,
-    "unique_hashes": 1432
+    "unique_hashes": 1452
   }
 }
