@@ -120,7 +120,7 @@
     }
   },
   "filter_rules": [],
-  "generated_at": "2026-12-06T22:58:31Z",
+  "generated_at": "2026-12-07T04:05:29Z",
   "occurrences": [
     {
       "build": "g2svyd.62c6887b",
@@ -666,13 +666,13 @@
     "repository": "imu31465/Bloxd-Build-Monitor"
   },
   "summary": {
-    "cached_hashes_reused": 745,
+    "cached_hashes_reused": 1490,
     "chunk_filter_rules": 0,
     "detections": 18,
     "environments": 3,
     "filter_rules": 14,
     "javascript_assets": 2235,
-    "new_hashes_scanned": 745,
+    "new_hashes_scanned": 0,
     "static_filter_rules": 14,
     "unique_hashes": 1490
   }
